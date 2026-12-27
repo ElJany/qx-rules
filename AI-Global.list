@@ -1,6 +1,6 @@
 # NAME: AI + Global Proxy (merged)
 # MERGED: 2026-12-27 from OverseasAI (viewer12/OverseasAI.list) + Proxy (ConnersHua/RuleGo)
-# TOTAL: 998 rules, duplicates removed
+# TOTAL: 981 rules (Meta/Muse rules removed 2026-12-27, handled by local rules), duplicates removed
 # POLICY: placeholder "Proxy" - override with force-policy in [filter_remote]
 host, a248.e.akamai.net, Proxy
 host, a771.dscq.akamai.net, Proxy
@@ -31,7 +31,6 @@ host, assets.msn.com, Proxy
 host, assets1.xboxlive.com, Proxy
 host, assets2.xboxlive.com, Proxy
 host, auth.grazie.ai, Proxy
-host, auth.meta.com, Proxy
 host, aws-language-servers.us-east-1.amazonaws.com, Proxy
 host, aws-toolkit-language-servers.amazonaws.com, Proxy
 host, az416426.vo.msecnd.net, Proxy
@@ -257,7 +256,6 @@ host-suffix, captions.ai, Proxy
 host-suffix, cartesia.ai, Proxy
 host-suffix, castbox.fm, Proxy
 host-suffix, cdn-telegram.org, Proxy
-host-suffix, cdninstagram.com, Proxy
 host-suffix, cerebras.ai, Proxy
 host-suffix, challenges.cloudflare.com, Proxy
 host-suffix, change.org, Proxy
@@ -390,7 +388,6 @@ host-suffix, evozi.com, Proxy
 host-suffix, exa.ai, Proxy
 host-suffix, f-droid.org, Proxy
 host-suffix, f8.com, Proxy
-host-suffix, facebookmail.com, Proxy
 host-suffix, factory.ai, Proxy
 host-suffix, fal.ai, Proxy
 host-suffix, fastspring.com, Proxy
@@ -399,7 +396,6 @@ host-suffix, fb.com, Proxy
 host-suffix, fb.me, Proxy
 host-suffix, fb.watch, Proxy
 host-suffix, fbaddins.com, Proxy
-host-suffix, fbcdn.net, Proxy
 host-suffix, fbsbx.com, Proxy
 host-suffix, fbworkmail.com, Proxy
 host-suffix, featureassets.org, Proxy
@@ -507,7 +503,6 @@ host-suffix, imgur.com, Proxy
 host-suffix, independent.co.uk, Proxy
 host-suffix, inflection.ai, Proxy
 host-suffix, inoreader.com, Proxy
-host-suffix, instagram.com, Proxy
 host-suffix, interaction.co, Proxy
 host-suffix, intercom.io, Proxy
 host-suffix, intercomcdn.com, Proxy
@@ -577,10 +572,6 @@ host-suffix, mega.co.nz, Proxy
 host-suffix, mega.io, Proxy
 host-suffix, mega.nz, Proxy
 host-suffix, mem.ai, Proxy
-host-suffix, messenger.com, Proxy
-host-suffix, meta.ai, Proxy
-host-suffix, meta.com, Proxy
-host-suffix, metaaivm.com, Proxy
 host-suffix, metamask.io, Proxy
 host-suffix, mexc.com, Proxy
 host-suffix, midjourney.com, Proxy
@@ -599,7 +590,6 @@ host-suffix, mozilla.ai, Proxy
 host-suffix, msn.com, Proxy
 host-suffix, mubi.com, Proxy
 host-suffix, murf.ai, Proxy
-host-suffix, muse.ai, Proxy
 host-suffix, myclaw.ai, Proxy
 host-suffix, myspace.com, Proxy
 host-suffix, myspacecdn.com, Proxy
@@ -634,8 +624,6 @@ host-suffix, oaistatic.com, Proxy
 host-suffix, oaistatsig.com, Proxy
 host-suffix, oaiusercontent.com, Proxy
 host-suffix, observeit.net, Proxy
-host-suffix, oculus.com, Proxy
-host-suffix, oculuscdn.com, Proxy
 host-suffix, ok.ru, Proxy
 host-suffix, okx.com, Proxy
 host-suffix, okx.com.cdn.cloudflare.net, Proxy
@@ -837,8 +825,6 @@ host-suffix, theinitium.com, Proxy
 host-suffix, themoviedb.org, Proxy
 host-suffix, thetvdb.com, Proxy
 host-suffix, thinkingmachines.ai, Proxy
-host-suffix, threads.com, Proxy
-host-suffix, threads.net, Proxy
 host-suffix, time.com, Proxy
 host-suffix, tineye.com, Proxy
 host-suffix, tiny.cc, Proxy
@@ -900,8 +886,6 @@ host-suffix, weaviate.io, Proxy
 host-suffix, wellsaid.io, Proxy
 host-suffix, wellsaidlabs.com, Proxy
 host-suffix, welt.de, Proxy
-host-suffix, whatsapp.com, Proxy
-host-suffix, whatsapp.net, Proxy
 host-suffix, whoer.net, Proxy
 host-suffix, wikibooks.org, Proxy
 host-suffix, wikidata.org, Proxy
@@ -964,7 +948,6 @@ host-suffix, zoominfo.com, Proxy
 host-suffix, zophar.net, Proxy
 host-suffix, zyxel.com, Proxy
 host-keyword, .blogspot., Proxy
-host-keyword, .facebook., Proxy
 host-keyword, .pinterest., Proxy
 host-keyword, bedrock, Proxy
 host-keyword, bedrock-runtime, Proxy
