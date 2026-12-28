@@ -1,6 +1,6 @@
 # NAME: AI + Global Proxy (merged)
 # MERGED: 2026-12-27 from OverseasAI (viewer12/OverseasAI.list) + Proxy (ConnersHua/RuleGo)
-# TOTAL: 981 rules (Meta/Muse rules removed 2026-12-27, handled by local rules), duplicates removed
+# TOTAL: 980 rules (Meta/Muse rules removed 2026-12-27, handled by local rules), duplicates removed
 # POLICY: placeholder "Proxy" - override with force-policy in [filter_remote]
 host, a248.e.akamai.net, Proxy
 host, a771.dscq.akamai.net, Proxy
@@ -545,7 +545,6 @@ host-suffix, line-scdn.net, Proxy
 host-suffix, line.me, Proxy
 host-suffix, link.com, Proxy
 host-suffix, linkedin.com, Proxy
-host-suffix, linux.do, Proxy
 host-suffix, liquid.ai, Proxy
 host-suffix, listennotes.com, Proxy
 host-suffix, litellm.ai, Proxy
